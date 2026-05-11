@@ -1,0 +1,6 @@
+anger
+fear
+happy
+neutral
+sad
+surprise
